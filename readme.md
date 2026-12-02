@@ -135,7 +135,7 @@ Follow [this guide](https://github.com/choff/anbox-modules).
    weston --xwayland
    ```
 
-2. From another terminal, if needed set `export WAYLAND_DISPLAY=wayland-0`, then launch Waydroid:
+2. From a terminal inside the wayland session, if needed set `export WAYLAND_DISPLAY=wayland-0`, then launch Waydroid:
    
    ```bash
    waydroid show-full-ui
